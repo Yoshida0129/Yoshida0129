@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="Tatsuya Yoshida. I always say I'm sleepy.">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2250"/><stop offset="1" stop-color="#5b5a9c"/></linearGradient><clipPath id="c"><rect width="1000" height="260" rx="14"/></clipPath>
+<style>.z{font:700 30px 'Segoe UI',Ubuntu,sans-serif;fill:#ffe9b0;animation:f 4s ease-in-out infinite}.y{animation-delay:.6s}.x{animation-delay:1.2s}@keyframes f{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.z{animation:none}}</style></defs>
+<g clip-path="url(#c)"><rect width="1000" height="260" fill="url(#s)"/>
+<g fill="#fff"><circle cx="70" cy="42" r="2"/><circle cx="190" cy="24" r="1.5"/><circle cx="330" cy="50" r="2"/><circle cx="470" cy="26" r="1.5"/><circle cx="640" cy="30" r="1.5"/><circle cx="960" cy="110" r="2"/><circle cx="740" cy="20" r="2"/><circle cx="35" cy="130" r="1.5"/></g>
+<path d="M610 44a34 34 0 1 0 30 50a29 29 0 0 1-30-50Z" fill="#ffe9b0"/>
+<path d="M0 205Q180 150 380 200T760 190T1000 175V260H0Z" fill="#454683"/><path d="M0 232Q260 196 520 228T1000 214V260H0Z" fill="#2c2e62"/>
+<g transform="translate(690 104)"><rect width="150" height="98" rx="9" fill="#11142f"/><rect x="7" y="7" width="136" height="80" rx="4" fill="#232a5c"/><path d="M38 44q10 9 20 0M92 44q10 9 20 0" fill="none" stroke="#ffe9b0" stroke-width="4" stroke-linecap="round"/><ellipse cx="75" cy="62" rx="6" ry="5" fill="#ffe9b0"/><circle cx="34" cy="58" r="6" fill="#ff9fb0" opacity=".6"/><circle cx="116" cy="58" r="6" fill="#ff9fb0" opacity=".6"/><path d="M-18 98H168L156 110H-6Z" fill="#8f93c4"/><path d="M-18 98H168L165 101H-15Z" fill="#c3c6e8"/></g>
+<text class="z" x="850" y="104">z</text><text class="z y" x="876" y="78">z</text><text class="z x" x="904" y="50">Z</text>
+<text x="60" y="118" font-family="'Segoe UI',Ubuntu,sans-serif" font-size="50" font-weight="700" fill="#fff">Tatsuya Yoshida</text><text x="62" y="158" font-family="'Segoe UI',Ubuntu,sans-serif" font-size="23" fill="#d9dbf5">I always say I'm sleepy.</text></g></svg>
